@@ -1,0 +1,24 @@
+week4subnets
+
+3 Public Subnets
+
+10.98.0.0/16 == Hyuga's Haunted House
+
+10.98.1.0/24 == public Byakugan room A
+{00001010.01100010.00000001.00000000}
+
+10.98.2.0/24 == public Byakugan room B
+{00001010.01100010.00000010.00000000}
+
+10.98.3.0/24 == public Byakugan room C
+{00001010.01100010.00000011.00000000}
+
+
+
+2 Private Subnets
+
+10.98.11.0/24 == private Byakugan room A
+{00001010.01100010.00001011.0000000}
+
+10.98.12.0/24 == private Byakugan room B
+{00001010.01100010.00001100.00000000}
